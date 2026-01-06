@@ -1,0 +1,22 @@
+{
+  "name": "coingecko-mcp-server",
+  "version": "1.0.0",
+  "description": "CoinGecko MCP Server with HTTP API for Postman testing",
+  "type": "module",
+  "main": "full-mcp-server.js",
+  "scripts": {
+    "start": "node full-mcp-server.js",
+    "dev": "node --watch full-mcp-server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "express": "^4.21.2",
+    "dotenv": "^16.4.7",
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "openai": "^4.77.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
